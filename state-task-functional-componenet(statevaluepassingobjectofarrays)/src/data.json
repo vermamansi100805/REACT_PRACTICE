@@ -1,0 +1,141 @@
+    [
+    {
+        "course_id": 1,
+        "course_name": "mernstack",
+        "duration": 4,
+        "trainers": [
+        "mansi",
+        "rajat",
+        "abhishek",
+        "yallesh",
+        "dashwath"
+        ],
+        "price": 50000,
+        "branch": "Thane",
+        "course_details": {
+        "frontend": [
+            "html",
+            "css",
+            "js",
+            "react",
+            "redux",
+            "redux-toolkit",
+            "react-query",
+            "bootstrap",
+            "tailwind css"
+        ],
+        "backend": [
+            "nodejs",
+            "expressjs",
+            "mongoose",
+            "restApi",
+            "graphQl"
+        ],
+        "database": [
+            "mongodb",
+            "mysql",
+            "postgreSql"
+        ],
+        "tools": [
+            "git",
+            "github",
+            "jenkins",
+            "linux",
+            "aws"
+        ]
+        }
+    },
+    {
+        "course_id": 2,
+        "course_name": "javaFullstack",
+        "duration": 5,
+        "trainers": [
+        "mansi",
+        "rajat",
+        "abhishek",
+        "yallesh",
+        "dashwath"
+        ],
+        "price": 50000,
+        "branch": "Thane",
+        "course_details": {
+        "frontend": [
+            "html",
+            "css",
+            "js",
+            "react",
+            "redux",
+            null,
+            "redux-toolkit",
+            "react-query",
+            "bootstrap",
+            "tailwind css"
+        ],
+        "backend": [
+            "java",
+            "spring",
+            "springboot",
+            "restApi",
+            "graphQl"
+        ],
+        "database": [
+            "mongodb",
+            "mysql",
+            "postgreSql"
+        ],
+        "tools": [
+            "git",
+            "github",
+            "jenkins",
+            "linux",
+            "aws"
+        ]
+        }
+    },
+    {
+        "course_id": 3,
+        "course_name": "pythonFullstack",
+        "duration": 4,
+        "trainers": [
+        "mansi",
+        "rajat",
+        "abhishek",
+        "yallesh",
+        "dashwath"
+        ],
+        "price": 50000,
+        "branch": "Thane",
+        "course_details": {
+        "frontend": [
+            "html",
+            "css",
+            "js",
+            "react",
+            "redux",
+            "redux-toolkit",
+            "react-query",
+            "bootstrap",
+            "tailwind css"
+        ],
+        "backend": [
+            "python",
+            "django",
+            "flask",
+            "restApi",
+            "graphQl"
+        ],
+        "database": [
+            "mongodb",
+            "mysql",
+            "postgreSql"
+        ],
+        "tools": [
+            "git",
+            "github",
+            "jenkins",
+            "linux",
+            "aws"
+        ]
+        }
+    }
+    ]

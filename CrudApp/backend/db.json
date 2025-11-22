@@ -1,0 +1,74 @@
+{
+  "courses": [
+    {
+      "title": "Mongodb",
+      "trainer": "Shashi Kunal",
+      "description": "MongoDB is a popular, open-source, NoSQL database known for its flexibility and scalability. It stores data in flexible, JSON-like documents, making it well-suited for handling diverse and evolving data structures in modern applications. It's widely used in web and mobile applications, especially where rapid development and scaling are crucial. ",
+      "createdAt": "2025-08-15",
+      "id": "a657"
+    },
+    {
+      "title": "Reactjs",
+      "trainer": "Shashi Kunal",
+      "description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript.",
+      "createdAt": "2025-08-13",
+      "id": "34bf"
+    },
+    {
+      "id": "b537",
+      "title": "JavaScript",
+      "trainer": "Diwakar",
+      "description": "JavaScript is a dynamic programming language primarily used to create interactive and dynamic content on websites. It is one of the three core technologies of the World Wide Web, working alongside HTML (which provides structure) and CSS (which handles styling).",
+      "createdAt": "2025-07-27"
+    },
+    {
+      "id": "4c00",
+      "title": "HTML&CSS",
+      "trainer": "Pooja",
+      "description": "HTML and CSS are foundational languages for web development, working together to create the structure and visual presentation of web pages.",
+      "createdAt": "2025-08-13"
+    },
+    {
+      "id": "2a1c",
+      "title": "Java",
+      "trainer": "Dixith",
+      "description": "Java is a popular programming language. Java is used to develop mobile apps, web apps, desktop apps, games and much more.",
+      "createdAt": "2025-08-12"
+    },
+    {
+      "id": "c331",
+      "title": "Nodejs",
+      "trainer": "Shashi",
+      "description": "Node.js is a free, open source tool that lets you run JavaScript outside the web browser. With Node.js, you can build fast and scalable applications.",
+      "createdAt": "2025-08-05"
+    },
+    {
+      "id": "a0d2",
+      "title": "Springboot",
+      "trainer": "Vinod",
+      "description": "Spring Boot is an open-source Java framework that simplifies the development of standalone, production-ready Spring applications.",
+      "createdAt": "2025-07-29"
+    },
+    {
+      "id": "87b6",
+      "title": "Tailwind&Bootstrap",
+      "trainer": "Diwakar",
+      "description": "Tailwind CSS and Bootstrap are both popular CSS frameworks used for front-end web development, but they differ significantly in their approach and philosophy.",
+      "createdAt": "2025-08-04"
+    },
+    {
+      "title": "Expressjs",
+      "trainer": "Shashi Kunal",
+      "description": "Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.",
+      "createdAt": "2025-08-11",
+      "id": "4ce2"
+    },
+    {
+      "id": "7c06",
+      "title": "React",
+      "trainer": "Chandana",
+      "description": "React is an open-source JavaScript library for building user interfaces (UIs). Developed and maintained by Facebook, it is widely used for creating dynamic and interactive web applications",
+      "createdAt": "2025-09-12"
+    }
+  ]
+}

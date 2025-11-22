@@ -1,0 +1,22 @@
+{
+  "courses": [
+    {
+      "title": "MERN",
+      "trainer": "Muthu sir",
+      "description": "The MERN stack is a popular, JavaScript-based technology stack for building web applications, consisting of MongoDB, Express.js, React, and Node.js. It enables developers to build full-stack applications using a single language for both the front and back ends",
+      "id": "7e8e"
+    },
+    {
+      "title": "SQL",
+      "trainer": "Dashwath sir",
+      "description": "Branch head",
+      "id": "50af"
+    },
+    {
+      "title": "Java",
+      "trainer": "Abhishek sir",
+      "description": "Java is a programming langauge",
+      "id": "228a"
+    }
+  ]
+}

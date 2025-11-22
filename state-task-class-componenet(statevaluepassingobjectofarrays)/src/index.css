@@ -1,0 +1,104 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body{
+  background-color: #0a0a0b;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+#courseBlock{
+  background: #1e172d;
+}
+#courseBlock article{
+  background-color: #1e172d;
+  height: 100%;
+  margin: 0 auto;
+  padding: 10px;
+  width: 90%;
+}
+#courseBlock article main{
+  width: 100%;
+}
+.container{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  height: 100%;
+}
+.container .list{
+  flex-basis: 32.7%;
+  background: #1111115b;
+  padding: 10px;
+}
+#courseBlock header h2{
+  color: #6d8b99;
+  font-weight: 200;
+  padding: 10px 0;
+  text-transform: uppercase;
+}
+.list h2{
+  color:#607D8B;
+  font-weight: 100;
+  text-transform: capitalize;
+  border-bottom: 1px solid;
+  padding-bottom: 10px;
+  margin: 5px 0;
+}
+.list>p,.list>div{
+  color: #607D8Be0;
+  font-size: 14px;
+  border-bottom: 1px solid #44444478;
+  padding: 10px 0;
+}
+.trainer{
+  display: flex;
+  gap: 5px;
+}
+.trainer>p{
+  background: #607D8B;
+  font-size: 11px;
+  color: #111;
+  padding: 4px 10px;
+  margin: 4px 0px;
+  border-radius: 5px;
+  border-bottom: 1px solid #FFC107;
+  text-transform: capitalize;
+}
+.c{
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.c>span{
+  background: #607D8B;
+  font-size: 11px;
+  color: #111;
+  padding: 4px 10px;
+  margin: 4px 0;
+  border-radius: 5px;
+  border-bottom: 1px solid #FFC107;
+  text-transform: capitalize;
+}
+.headings{
+  color: #673AB7;
+  text-transform: capitalize;
+  font-weight: 100;
+  border-bottom: 1px solid #673AB7;
+  padding: 5px 0;
+}
+button{
+  background: #3F51B5;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  text-transform: capitalize;
+  font-weight: bold;
+  color: #fff;
+}
+button:hover{
+  background-color: #673AB7;
+}

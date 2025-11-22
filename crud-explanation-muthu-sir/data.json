@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Mansi",
+      "email": "mansi@gmail.com",
+      "phone": "1234567890"
+    },
+    {
+      "id": "2",
+      "name": "Riya",
+      "email": "riya@gmail.com",
+      "phone": "9324618382"
+    }
+  ]
+}

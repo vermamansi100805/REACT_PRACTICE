@@ -1,0 +1,4 @@
+- Fix useEffect dependency in AllCourses.jsx to prevent infinite re-renders ✓
+- Correct delete URL in CourseDetails.jsx to use HTTP and correct path ✓
+- Fix fetch and PUT URLs in EditCourse.jsx, remove undefined variables from payload ✓
+- Advise on running JSON Server for backend ✓
